@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What is the line that divides a symmetrical shape into two equal parts called?",
+    "options": ["Axis", "Mirror line", "Line of symmetry", "Edge"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "How many lines of symmetry does a square have?",
+    "options": ["1", "2", "3", "4"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which transformation is shown when a shape is flipped?",
+    "options": ["Rotation", "Reflection", "Translation", "Enlargement"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which shape is the same when rotated 180°?",
+    "options": ["Rectangle", "Butterfly", "Triangle", "Leaf"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which of the following letters have vertical symmetry?",
+    "options": ["A", "B", "C", "D"],
+    "correct": 0
+  }
+]
